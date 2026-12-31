@@ -1,0 +1,10 @@
+{
+  "name": "swarm-sync",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": true },
+  "vars": { "SITE": "https://huntergcook.github.io/swarm/", "OWNER": "huntergcook" },
+  "d1_databases": [{ "binding": "DB", "database_name": "swarm-sync", "database_id": "facb22ac-585c-4c58-ad25-6b6ae5e217fa" }]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "swarm-sync",
+  "description": "Signs players of Swarm to Scale in with GitHub and keeps one save for each.",
+  "private": true,
+  "type": "module",
+  "license": "GPL-3.0",
+  "scripts": { "deploy": "wrangler deploy", "test": "node --test worker.test.mjs" },
+  "devDependencies": { "miniflare": "^4.0.0", "wrangler": "^4.45.0" }
+}
